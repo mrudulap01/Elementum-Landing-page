@@ -1,0 +1,182 @@
+.heroSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 5%;
+  min-height: 80vh;
+  background-color: #ffffff; /* Pure white background like Figma */
+  overflow: hidden;
+  text-align: center;
+  
+}
+
+/* Small abstract pink shape on right side */
+.abstractShape {
+  position: absolute;
+  right: 10%;
+  top: 15%;
+  width: 90px;
+  height: 90px;
+  z-index: 0;
+  opacity: 0.9;
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.scribbleLeft {
+  position: absolute;
+  left: 2%;
+  top: 25%;
+  z-index: 0;
+  opacity: 0.8;
+  animation: float 6s ease-in-out infinite;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px; /* Reduced container width for more whitespace */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.headline {
+  font-size: 6rem; /* Reduced by ~25% from 8rem */
+  font-weight: 600;
+  line-height: 1.05; /* Increased breathing room between lines */
+  color: #000000;
+  margin-bottom: 40px; /* More whitespace */
+  letter-spacing: -2px;
+}
+
+/* Yellow scribble underline */
+.underlineYellow {
+  position: relative;
+  display: inline-block;
+  color: #000;
+}
+
+.underlineYellow::after {
+  content: '';
+  position: absolute;
+  left: -5%;
+  bottom: 8px; /* Pulled up closer to text */
+  width: 110%;
+  height: 8px;
+  background-color: #fef08a; /* soft pastel yellow */
+  border-radius: 4px;
+  z-index: -1;
+  transform: rotate(-1.5deg);
+}
+
+/* Pink background highlight */
+.highlightPink {
+  background-color: #fbcfe8; /* soft pink */
+  padding: 0 10px; /* Reduced padding */
+  border-radius: 20px; /* Reduced radius */
+  display: inline-block;
+  color: #000;
+}
+
+/* Green background highlight */
+.highlightGreen {
+  background-color: #dcfce7; /* soft green */
+  padding: 0 10px;
+  border-radius: 20px;
+  display: inline-block;
+  color: #000;
+}
+
+.subtext {
+  font-size: 0.95rem; /* Smaller text */
+  font-weight: 400;
+  line-height: 1.6;
+  color: #555555;
+  max-width: 450px; /* Narrower width matching Figma */
+  margin: 0 auto 50px;
+}
+
+/* Subtle decorative underline accent */
+.underline {
+  position: relative;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+/* Exact Avatar Positioning matching Figma */
+.avatarContainer {
+  position: relative;
+  width: 900px; /* Spans across the center */
+  height: 200px;
+  margin: 0 auto;
+}
+
+.avatar {
+  position: absolute;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  animation: floatAvatar 6s ease-in-out infinite;
+}
+
+@keyframes floatAvatar {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.avatar:hover {
+  transform: scale(1.05) translateY(-5px) !important;
+  z-index: 10;
+}
+
+/* 8 Avatars exact positioning */
+.av1 { width: 85px; height: 85px; left: 0px; top: 80px; background-image: url('https://i.pravatar.cc/150?img=68'); animation-delay: 0s; }
+.av2 { width: 100px; height: 100px; left: 90px; top: 40px; background-image: url('https://i.pravatar.cc/150?img=11'); animation-delay: 0.5s; z-index: 2; }
+.av3 { width: 140px; height: 140px; left: 200px; top: 0px; background-image: url('https://i.pravatar.cc/150?img=33'); animation-delay: 1s; z-index: 3; }
+.av4 { width: 120px; height: 120px; left: 340px; top: 80px; background-image: url('https://i.pravatar.cc/150?img=12'); animation-delay: 1.5s; z-index: 4; }
+.av5 { width: 90px; height: 90px; left: 470px; top: 20px; background-image: url('https://i.pravatar.cc/150?img=53'); animation-delay: 0.2s; z-index: 5; }
+.av6 { width: 100px; height: 100px; left: 570px; top: 60px; background-image: url('https://i.pravatar.cc/150?img=60'); animation-delay: 0.7s; z-index: 6; }
+.av7 { width: 125px; height: 125px; left: 680px; top: 10px; background-image: url('https://i.pravatar.cc/150?img=61'); animation-delay: 1.2s; z-index: 7; }
+.av8 { width: 95px; height: 95px; left: 810px; top: 50px; background-image: url('https://i.pravatar.cc/150?img=62'); animation-delay: 0.4s; z-index: 8; }
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .headline {
+    font-size: 4.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 100px 24px;
+  }
+  .headline {
+    font-size: 3.5rem;
+  }
+  .avatarCluster {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .avatar {
+    transform: none !important; /* disable scatter on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .headline {
+    font-size: 2.5rem;
+  }
+}

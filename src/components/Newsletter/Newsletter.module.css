@@ -1,0 +1,155 @@
+.newsletterSection {
+  padding: 160px 5% 80px; /* Increased top padding to match Figma proportions */
+  background-color: #dcfce7; /* Green background over full section */
+  display: flex;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  background-color: transparent; 
+  padding: 0 40px;
+  width: 100%;
+  max-width: 1400px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-size: 6.5rem; /* Massive, memorable display size */
+  font-weight: 600;
+  line-height: 1;
+  color: #111111;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+}
+
+.subheading {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #444444;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+/* Rounded pill shape button */
+.subscribeBtn {
+  background-color: #111111; /* Black background */
+  color: #ffffff; /* White text */
+  font-size: 1.1rem;
+  font-weight: 500; /* Bolder button text */
+  padding: 20px 56px; /* Slightly larger padded pill */
+  border-radius: 100px; /* fully rounded pill */
+  border: none;
+  cursor: pointer;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.4s ease, box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subscribeBtn:hover {
+  background-color: #222222;
+  transform: translateY(-4px) scale(1.05); /* Float up and scale */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Soft, deep shadow */
+}
+
+/* Decorative abstract line graphics */
+.decorationTop {
+  position: absolute;
+  top: -120px; /* Moves above the text */
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.purpleHalfCircle {
+  position: absolute;
+  right: 0;
+  top: 50%; /* Center vertically within the whole section */
+  width: 180px;
+  height: 360px;
+  background-color: #a855f7;
+  border-top-left-radius: 360px;
+  border-bottom-left-radius: 360px;
+  z-index: 0;
+  animation: floatGeo 8s ease-in-out infinite;
+  transform-origin: right center;
+}
+
+@keyframes floatGeo {
+  0% { transform: translateY(-50%) scaleY(1); }
+  50% { transform: translateY(-50%) scaleY(1.05); }
+  100% { transform: translateY(-50%) scaleY(1); }
+}
+
+/* Responsive Configuration */
+@media (max-width: 1024px) {
+  .heading {
+  letter-spacing: 3px;
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .newsletterSection {
+    padding: 80px 24px;
+  }
+  
+  .container {
+    padding: 60px 24px;
+    border-radius: 32px;
+  }
+  
+  .heading {
+  letter-spacing: 3px;
+    font-size: 3rem;
+  }
+  
+  .subheading {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+  }
+  
+  .decoration1 {
+    width: 100px;
+    height: 100px;
+    top: -5%;
+    left: -5%;
+  }
+  
+  .decoration2 {
+    width: 100px;
+    height: 100px;
+    bottom: -5%;
+    right: -5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+  letter-spacing: 3px;
+    font-size: 2.2rem;
+  }
+  
+  .subheading {
+    font-size: 1rem;
+  }
+  
+  .subscribeBtn {
+    padding: 16px 36px;
+    font-size: 1rem;
+    width: 100%; /* Make button full width on small screens */
+  }
+}
