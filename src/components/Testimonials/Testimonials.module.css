@@ -25,6 +25,12 @@
   position: relative;
   z-index: 2;
   box-shadow: 0 10px 40px rgba(0,0,0,.03);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.08);
 }
 
 .quoteContent {
@@ -68,8 +74,9 @@
 }
 
 .userImage:hover {
-  transform: scale(1.1) translateY(-5px);
-  z-index: 3;
+  transform: scale(1.2) translateY(-10px) rotate(5deg) !important;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15), 0 0 0 6px #ffffff;
+  z-index: 10;
 }
 
 .img1 {

@@ -102,9 +102,11 @@
 /* Exact Avatar Positioning matching Figma */
 .avatarContainer {
   position: relative;
-  width: 900px; /* Spans across the center */
-  height: 140px; /* Reduced container height */
-  margin: 40px auto 0; /* Exactly 40px gap between text and avatars */
+  width: 100%;
+  max-width: 1400px; /* Full page width so avatars don't overlap */
+  height: 200px; /* Softer height */
+  margin: 40px auto 0;
+  z-index: 2;
 }
 
 .avatar {
@@ -126,9 +128,20 @@
 }
 
 .avatar:hover {
-  transform: scale(1.05) translateY(-5px) !important;
-  z-index: 10;
+  transform: scale(1.2) translateY(-10px) !important;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15), 0 0 0 6px #ffffff;
+  z-index: 20;
 }
+
+/* 8 Avatars positioned gracefully across the full width */
+.av1 { width: 90px; height: 90px; left: 2%; top: 110px; background-image: url('https://i.pravatar.cc/150?img=68'); animation-delay: 0s; }
+.av2 { width: 100px; height: 100px; left: 15%; top: 50px; background-image: url('https://i.pravatar.cc/150?img=11'); animation-delay: 0.1s; }
+.av3 { width: 110px; height: 110px; left: 28%; top: 10px; background-image: url('https://i.pravatar.cc/150?img=33'); animation-delay: 0.2s; }
+.av4 { width: 120px; height: 120px; left: 42%; top: 80px; background-image: url('https://i.pravatar.cc/150?img=12'); animation-delay: 0.3s; }
+.av5 { width: 90px; height: 90px; left: 55%; top: 30px; background-image: url('https://i.pravatar.cc/150?img=14'); animation-delay: 0.4s; }
+.av6 { width: 100px; height: 100px; left: 68%; top: 60px; background-image: url('https://i.pravatar.cc/150?img=15'); animation-delay: 0.5s; }
+.av7 { width: 110px; height: 110px; left: 82%; top: 0px; background-image: url('https://i.pravatar.cc/150?img=16'); animation-delay: 0.6s; }
+.av8 { width: 90px; height: 90px; left: 93%; top: 90px; background-image: url('https://i.pravatar.cc/150?img=17'); animation-delay: 0.7s; }
 
 /* Responsive Adjustments */
 @media (max-width: 1024px) {
@@ -154,10 +167,11 @@
     width: 100%;
     height: auto;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 15px;
-    margin: 30px auto 0;
+    gap: 12px;
+    margin: 40px auto 0;
   }
   .avatar {
     position: relative;
@@ -165,10 +179,10 @@
     right: auto !important;
     top: auto !important;
     transform: none !important;
+    width: 60px !important;
+    height: 60px !important;
   }
-  .av1 { width: 70px !important; height: 70px !important; }
-  .av2 { width: 90px !important; height: 90px !important; transform: none !important; }
-  .av3 { width: 80px !important; height: 80px !important; }
+  .av4, .av7 { width: 70px !important; height: 70px !important; }
 }
 
 @media (max-width: 480px) {
@@ -176,9 +190,11 @@
     font-size: 2.5rem;
   }
   .avatarContainer {
-    gap: 10px;
+    gap: 8px;
   }
-  .av1 { width: 60px !important; height: 60px !important; }
-  .av2 { width: 70px !important; height: 70px !important; }
-  .av3 { width: 60px !important; height: 60px !important; }
+  .avatar {
+    width: 50px !important;
+    height: 50px !important;
+  }
+  .av4, .av7 { width: 60px !important; height: 60px !important; }
 }

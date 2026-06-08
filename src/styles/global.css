@@ -79,23 +79,34 @@ body.custom-cursor-active * {
   z-index: 0;
 }
 
-  background: radial-gradient(circle, rgba(255, 190, 210, 0.03), transparent 60%);
-  width: 100vw;
-  height: 100vw;
-  top: 0vh;
-  left: 0vw;
-}
-
-  background: radial-gradient(circle, rgba(210, 180, 255, 0.03), transparent 60%);
+.glow-pink {
+  background: radial-gradient(circle, rgba(255, 190, 210, 0.15), transparent 70%);
   width: 120vw;
   height: 120vw;
-  top: 100vh;
-  right: -20vw;
+  max-width: 1500px;
+  max-height: 1500px;
+  top: 60vh; /* Positioned behind 'Tomorrow should be better' section */
+  left: 50vw;
+  transform: translateX(-50%);
 }
 
-  background: radial-gradient(circle, rgba(190, 255, 220, 0.03), transparent 60%);
-  width: 150vw;
-  height: 150vw;
-  top: 250vh;
-  left: -20vw;
+.glow-lavender {
+  background: radial-gradient(circle, rgba(210, 180, 255, 0.12), transparent 70%);
+  width: 100vw;
+  height: 100vw;
+  max-width: 1200px;
+  max-height: 1200px;
+  top: 120vh;
+  right: -10vw;
+}
+
+.glow-mint {
+  background: radial-gradient(circle, rgba(220, 252, 231, 0.2), transparent 70%); /* Light green tint */
+  width: 140vw;
+  height: 140vw;
+  max-width: 1800px;
+  max-height: 1800px;
+  top: 180vh; /* Positioned behind 'What we can offer you' section */
+  left: 50vw;
+  transform: translateX(-50%);
 }

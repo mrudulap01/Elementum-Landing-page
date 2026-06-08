@@ -62,13 +62,17 @@
   padding: 80px 24px;
   margin: 0 -24px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-  transition: background-color 0.25s ease, border-radius 0.25s ease, border-color 0.25s ease;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
   cursor: pointer;
 }
 
 .serviceRow:hover {
-  background-color: #fafafa;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  transform: scale(1.01) translateX(10px);
+  padding-left: 32px;
   border-bottom-color: transparent;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
 }
 
 .categoryWrap {
@@ -133,11 +137,12 @@
 }
 
 .arrowIcon {
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .serviceRow:hover .arrowIcon {
-  transform: translateX(8px);
+  transform: translateX(16px) scale(1.2);
+  color: #ff7675;
 }
 
 /* Responsive adjustments */

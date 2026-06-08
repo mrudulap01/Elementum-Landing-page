@@ -59,11 +59,18 @@ const Hero = () => {
           We are a team of strategists, designers, communicators, researchers. Together, we believe that progress only happens when you <span className={styles.underline}>refuse to play things safe.</span>
         </motion.p>
 
-        <motion.div className={styles.avatarContainer} variants={containerVariants}>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av1}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av2}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av3}`}></motion.div>
-        </motion.div>
+      </motion.div>
+
+      {/* Avatars spanning full width, outside the constrained content box */}
+      <motion.div className={styles.avatarContainer} variants={containerVariants} initial="hidden" animate="visible">
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av1}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av2}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av3}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av4}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av5}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av6}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av7}`}></motion.div>
+        <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av8}`}></motion.div>
       </motion.div>
     </section>
   );
