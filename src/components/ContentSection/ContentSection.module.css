@@ -2,8 +2,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 40px 5%; /* Drastically reduced vertical breathing room for overlap */
-  max-width: 1400px; /* Wider to allow images to push to edges */
+  padding: 140px 5%;
+  max-width: 1400px;
   margin: 0 auto;
   gap: 80px;
   background-color: transparent;
@@ -28,22 +28,23 @@
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  max-width: 500px;
+  max-width: 450px; /* Increased whitespace around text */
+  padding-right: 40px;
 }
 
 .heading {
-  font-size: 4.5rem;
+  font-size: 2.8rem; /* Reduced by ~15% from 3.2rem */
   font-weight: 600;
   line-height: 1.1;
   color: #111111;
   margin-bottom: 32px;
-  letter-spacing: -1.5px;
+  letter-spacing: -1.2px;
 }
 
 .description {
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.8;
   color: #555555;
   margin-bottom: 40px;
   max-width: 100%;
@@ -105,7 +106,7 @@
   border-radius: 50%;
   background-size: cover;
   background-position: center;
-  box-shadow: 0 40px 80px rgba(0,0,0,0.12); /* Deep premium shadow */
+  box-shadow: 0 20px 60px rgba(0,0,0,0.05), 0 0 40px rgba(255, 190, 210, 0.1); /* Deep premium shadow + soft radial glow */
   position: relative;
   z-index: 1;
   transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -113,61 +114,58 @@
 }
 
 .circularImage:hover {
-  transform: scale(1.03); /* Premium subtle float */
+  transform: scale(1.01); /* Premium extremely subtle float */
 }
 
 /* Localized Image Glows */
 .localGlowPink {
   position: absolute;
-  width: 600px;
-  height: 600px;
+  width: 1000px; /* Large soft glow */
+  height: 1000px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, #fca5a5 0%, transparent 70%);
-  filter: blur(140px);
-  opacity: 0.15;
+  background: radial-gradient(circle, #fbcfe8 0%, transparent 60%);
+  opacity: 0.04; /* Very low opacity */
   z-index: 0;
   pointer-events: none;
 }
 
 .localGlowPurple {
   position: absolute;
-  width: 600px;
-  height: 600px;
+  width: 800px;
+  height: 800px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   background: radial-gradient(circle, #d8b4fe 0%, transparent 70%);
-  filter: blur(140px);
-  opacity: 0.15;
+  opacity: 0.04; /* Very low opacity */
   z-index: 0;
   pointer-events: none;
 }
 
-/* Decorative background elements */
-.layeredCircleBg {
+/* Decorative Elements */
+.coralSquare {
   position: absolute;
-  width: 800px;
-  height: 800px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(254,202,202,0.3) 0%, rgba(255,255,255,0) 70%);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 0;
-  pointer-events: none;
+  width: 160px;
+  height: 160px;
+  background-color: #ff7675;
+  top: -5%;
+  right: 5%;
+  transform: rotate(15deg);
+  z-index: 0; /* Partially behind the image */
+  opacity: 0.6;
 }
 
-.triVar1 {
+.organicLine {
   position: absolute;
-  width: 100px;
-  height: 100px;
-  bottom: -5%;
-  right: -5%;
-  z-index: 2;
-  opacity: 0.9;
-  animation: floatLine 7s ease-in-out infinite;
+  top: -20%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  z-index: 0; /* Flow behind the image */
+  opacity: 0.3;
+  pointer-events: none;
 }
 
 .triVar2 {
@@ -183,8 +181,8 @@
 
 .purpleShape {
   position: absolute;
-  width: 150px;
-  height: 150px;
+  width: 125px;
+  height: 125px;
   bottom: 0%;
   right: -10%;
   background-color: #d8b4fe;

@@ -14,7 +14,6 @@
   max-width: 1000px;
   max-height: 1000px;
   background: radial-gradient(circle, #fca5a5 0%, transparent 70%);
-  filter: blur(180px); /* Increased blur */
   opacity: 0.15; /* Exact 15% opacity requested */
   z-index: 0;
   pointer-events: none;
@@ -29,7 +28,6 @@
   max-width: 1200px;
   max-height: 1200px;
   background: radial-gradient(circle, #d8b4fe 0%, transparent 70%);
-  filter: blur(180px);
   opacity: 0.15;
   z-index: 0;
   pointer-events: none;

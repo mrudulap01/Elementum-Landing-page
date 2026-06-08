@@ -30,15 +30,8 @@ const CustomCursor = () => {
 
     const handleMouseOver = (e) => {
       const target = e.target;
-      // Detect if we are hovering an interactive element
-      const isInteractive = target.closest('button') || 
-                            target.closest('a') || 
-                            target.closest('input') || 
-                            target.closest('[role="button"]') ||
-                            target.closest('.avatar') ||
-                            target.closest('.serviceRow') ||
-                            window.getComputedStyle(target).cursor === 'pointer';
-                            
+      // Detect if we are hovering an interactive element (fast DOM check only)
+      const isInteractive = target.closest('button, a, input, [role="button"], .avatar, .serviceRow');
       setIsHovered(!!isInteractive);
     };
 

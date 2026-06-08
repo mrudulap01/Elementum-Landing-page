@@ -58,7 +58,6 @@ const Services = () => {
       
       {/* Decorative purple geometric shapes */}
       <div className={styles.geoShape1}></div>
-      <div className={styles.geoShape2}></div>
       
       <motion.div 
         className={styles.servicesList}

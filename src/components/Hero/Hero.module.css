@@ -4,25 +4,13 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 120px 5%;
-  min-height: 80vh;
+  padding: 80px 5% 40px; /* Aggressively reduced padding, NO min-height */
   background-color: #ffffff; /* Pure white background like Figma */
   overflow: hidden;
   text-align: center;
-  
 }
 
-/* Small abstract pink shape on right side */
-.abstractShape {
-  position: absolute;
-  right: 10%;
-  top: 15%;
-  width: 90px;
-  height: 90px;
-  z-index: 0;
-  opacity: 0.9;
-  animation: float 5s ease-in-out infinite;
-}
+/* Removed abstract shape to reduce visual noise */
 
 @keyframes float {
   0% { transform: translateY(0px) rotate(0deg); }
@@ -32,11 +20,11 @@
 
 .scribbleLeft {
   position: absolute;
-  left: 2%;
-  top: 25%;
+  left: -2%;
+  top: 15%;
   z-index: 0;
-  opacity: 0.8;
-  animation: float 6s ease-in-out infinite;
+  opacity: 0.65;
+  animation: float 8s ease-in-out infinite;
 }
 
 .content {
@@ -49,12 +37,12 @@
 }
 
 .headline {
-  font-size: 6rem; /* Reduced by ~25% from 8rem */
+  font-size: clamp(3.2rem, 6.5vw, 4.4rem);
   font-weight: 600;
-  line-height: 1.05; /* Increased breathing room between lines */
+  line-height: 0.95;
   color: #000000;
-  margin-bottom: 40px; /* More whitespace */
-  letter-spacing: -2px;
+  margin-bottom: 24px; /* Big reduction to tightly group text */
+  letter-spacing: -1.5px;
 }
 
 /* Yellow scribble underline */
@@ -80,8 +68,8 @@
 /* Pink background highlight */
 .highlightPink {
   background-color: #fbcfe8; /* soft pink */
-  padding: 0 10px; /* Reduced padding */
-  border-radius: 20px; /* Reduced radius */
+  padding: 0 8px; /* Reduced padding */
+  border-radius: 16px; /* Reduced radius */
   display: inline-block;
   color: #000;
 }
@@ -89,19 +77,19 @@
 /* Green background highlight */
 .highlightGreen {
   background-color: #dcfce7; /* soft green */
-  padding: 0 10px;
-  border-radius: 20px;
+  padding: 0 8px;
+  border-radius: 16px;
   display: inline-block;
   color: #000;
 }
 
 .subtext {
-  font-size: 0.95rem; /* Smaller text */
+  font-size: 1rem;
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.8;
   color: #555555;
-  max-width: 450px; /* Narrower width matching Figma */
-  margin: 0 auto 50px;
+  max-width: 500px;
+  margin: 0 auto 0px; /* Text gap reduced completely, relying on avatarContainer margin */
 }
 
 /* Subtle decorative underline accent */
@@ -115,8 +103,8 @@
 .avatarContainer {
   position: relative;
   width: 900px; /* Spans across the center */
-  height: 200px;
-  margin: 0 auto;
+  height: 140px; /* Reduced container height */
+  margin: 40px auto 0; /* Exactly 40px gap between text and avatars */
 }
 
 .avatar {
@@ -125,7 +113,7 @@
   background-color: #e0e0e0;
   background-size: cover;
   background-position: center;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08), 0 5px 15px rgba(0,0,0,0.03);
   transition: transform 0.3s ease;
   cursor: pointer;
   animation: floatAvatar 6s ease-in-out infinite;
@@ -142,41 +130,55 @@
   z-index: 10;
 }
 
-/* 8 Avatars exact positioning */
-.av1 { width: 85px; height: 85px; left: 0px; top: 80px; background-image: url('https://i.pravatar.cc/150?img=68'); animation-delay: 0s; }
-.av2 { width: 100px; height: 100px; left: 90px; top: 40px; background-image: url('https://i.pravatar.cc/150?img=11'); animation-delay: 0.5s; z-index: 2; }
-.av3 { width: 140px; height: 140px; left: 200px; top: 0px; background-image: url('https://i.pravatar.cc/150?img=33'); animation-delay: 1s; z-index: 3; }
-.av4 { width: 120px; height: 120px; left: 340px; top: 80px; background-image: url('https://i.pravatar.cc/150?img=12'); animation-delay: 1.5s; z-index: 4; }
-.av5 { width: 90px; height: 90px; left: 470px; top: 20px; background-image: url('https://i.pravatar.cc/150?img=53'); animation-delay: 0.2s; z-index: 5; }
-.av6 { width: 100px; height: 100px; left: 570px; top: 60px; background-image: url('https://i.pravatar.cc/150?img=60'); animation-delay: 0.7s; z-index: 6; }
-.av7 { width: 125px; height: 125px; left: 680px; top: 10px; background-image: url('https://i.pravatar.cc/150?img=61'); animation-delay: 1.2s; z-index: 7; }
-.av8 { width: 95px; height: 95px; left: 810px; top: 50px; background-image: url('https://i.pravatar.cc/150?img=62'); animation-delay: 0.4s; z-index: 8; }
-
 /* Responsive Adjustments */
 @media (max-width: 1024px) {
   .headline {
     font-size: 4.5rem;
   }
+  .avatarContainer {
+    width: 100%;
+  }
 }
 
 @media (max-width: 768px) {
   .heroSection {
-    padding: 100px 24px;
+    padding: 80px 24px 40px;
   }
   .headline {
     font-size: 3.5rem;
   }
-  .avatarCluster {
-    flex-wrap: wrap;
+  .scribbleLeft {
+    display: none;
+  }
+  .avatarContainer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 15px;
+    margin: 30px auto 0;
   }
   .avatar {
-    transform: none !important; /* disable scatter on mobile */
+    position: relative;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    transform: none !important;
   }
+  .av1 { width: 70px !important; height: 70px !important; }
+  .av2 { width: 90px !important; height: 90px !important; transform: none !important; }
+  .av3 { width: 80px !important; height: 80px !important; }
 }
 
 @media (max-width: 480px) {
   .headline {
     font-size: 2.5rem;
   }
+  .avatarContainer {
+    gap: 10px;
+  }
+  .av1 { width: 60px !important; height: 60px !important; }
+  .av2 { width: 70px !important; height: 70px !important; }
+  .av3 { width: 60px !important; height: 60px !important; }
 }

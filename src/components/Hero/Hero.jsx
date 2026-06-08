@@ -36,18 +36,10 @@ const Hero = () => {
 
   return (
     <section className={styles.heroSection}>
-      {/* Design Elements */}
-      <div className={styles.abstractShape}>
-        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M50 0C77.6142 0 100 22.3858 100 50C100 77.6142 77.6142 100 50 100C22.3858 100 0 77.6142 0 50C0 22.3858 22.3858 0 50 0Z" fill="#fbcfe8" />
-        </svg>
-      </div>
-      
-      {/* Left side scribble */}
+      {/* Left side organic line */}
       <div className={styles.scribbleLeft}>
-        <svg width="120" height="300" viewBox="0 0 120 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M-10 20 C 60 50, 100 120, 20 180 C -40 240, 80 280, 50 320" stroke="#111111" strokeWidth="2.5" fill="none" />
-          <path d="M-30 50 C 40 80, 120 150, 40 210 C -20 270, 60 310, 30 350" stroke="#fca5a5" strokeWidth="2.5" fill="none" />
+        <svg width="200" height="400" viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-30 50 C 60 100, 160 200, 40 280 C -40 340, 80 380, 50 420" stroke="#fbcfe8" strokeWidth="3" fill="none" />
         </svg>
       </div>
 
@@ -71,11 +63,6 @@ const Hero = () => {
           <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av1}`}></motion.div>
           <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av2}`}></motion.div>
           <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av3}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av4}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av5}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av6}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av7}`}></motion.div>
-          <motion.div variants={itemVariants} className={`${styles.avatar} ${styles.av8}`}></motion.div>
         </motion.div>
       </motion.div>
     </section>

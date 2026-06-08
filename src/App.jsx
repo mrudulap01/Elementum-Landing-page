@@ -9,6 +9,7 @@ import Services from './components/Services/Services';
 import Testimonials from './components/Testimonials/Testimonials';
 import Newsletter from './components/Newsletter/Newsletter';
 import Footer from './components/Footer/Footer';
+import ScrollLine from './components/ScrollLine/ScrollLine';
 
 const App = () => {
   useEffect(() => {
@@ -40,9 +41,14 @@ const App = () => {
     <div>
       <CustomCursor />
       <Navbar />
-      <main>
+      <main style={{ position: 'relative' }}>
+        <ScrollLine />
+        {/* Soft Glows for Atmosphere */}
+        <div className="glow-pink" aria-hidden="true" />
+        <div className="glow-lavender" aria-hidden="true" />
+        <div className="glow-mint" aria-hidden="true" />
+
         <Hero />
-        
         <MiddleSectionWrapper>
           <ContentSection 
             variant={1}

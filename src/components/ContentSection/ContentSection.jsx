@@ -31,15 +31,15 @@ const ContentSection = ({
 
       <div className={styles.imageContent}>
         
-        {/* Soft layered background blob (Only on variant 1) */}
-        {variant === 1 && (
-          <div className={styles.layeredCircleBg}></div>
+
+        {/* Decorative Shapes */}
+        {variant === 1 ? (
+          <div className={styles.coralSquare}></div>
+        ) : (
+          <svg className={`${styles.floatingTriangle} ${styles.triVar2}`} viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="50,10 90,90 10,90" fill="#ff7675" />
+          </svg>
         )}
-        
-        {/* Red Triangles - Positioned differently based on variant */}
-        <svg className={`${styles.floatingTriangle} ${variant === 1 ? styles.triVar1 : styles.triVar2}`} viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="50,10 90,90 10,90" fill="#ff7675" />
-        </svg>
 
         {/* Floating purple shape (Only on variant 2) */}
         {variant === 2 && (

@@ -17,7 +17,7 @@
 }
 
 .heading {
-  font-size: 5rem;
+  font-size: 4.2rem;
   font-weight: 600;
   line-height: 1.1;
   color: #111111;
@@ -35,8 +35,8 @@
 
 .geoShape1 {
   position: absolute;
-  width: 150px;
-  height: 150px;
+  width: 125px;
+  height: 125px;
   background-color: #e9d5ff;
   border-radius: 40px;
   top: 10%;
@@ -47,19 +47,7 @@
   animation: floatGeo 8s ease-in-out infinite;
 }
 
-.geoShape2 {
-  position: absolute;
-  width: 80px;
-  height: 80px;
-  background-color: #e9d5ff;
-  border-radius: 20px;
-  bottom: 20%;
-  left: 5%;
-  transform: rotate(-25deg);
-  opacity: 0.4;
-  z-index: 0;
-  animation: floatGeo 6s ease-in-out infinite reverse;
-}
+/* geoShape2 removed for less clutter */
 
 @keyframes floatGeo {
   0% { transform: translateY(0px) rotate(15deg); }
@@ -71,7 +59,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 60px 24px;
+  padding: 80px 24px;
   margin: 0 -24px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   transition: background-color 0.25s ease, border-radius 0.25s ease, border-color 0.25s ease;
@@ -79,8 +67,7 @@
 }
 
 .serviceRow:hover {
-  background-color: #f8fafc; /* Slight background tint */
-  border-radius: 16px;
+  background-color: #fafafa;
   border-bottom-color: transparent;
 }
 
@@ -104,7 +91,7 @@
 }
 
 .serviceTitle {
-  font-size: 4.5rem; /* Slightly larger for better hierarchy */
+  font-size: 3.4rem; /* Slightly reduced */
   font-weight: 500;
   color: #111111;
   margin: 0;
@@ -126,7 +113,7 @@
   opacity: 0.9;
   mix-blend-mode: multiply;
   pointer-events: none;
-  animation: rotateCircle 15s linear infinite;
+  animation: rotateCircle 30s linear infinite;
 }
 
 @keyframes rotateCircle {
@@ -150,7 +137,7 @@
 }
 
 .serviceRow:hover .arrowIcon {
-  transform: translateX(12px); /* Exact translation requested */
+  transform: translateX(8px);
 }
 
 /* Responsive adjustments */

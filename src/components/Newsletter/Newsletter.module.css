@@ -1,5 +1,5 @@
 .newsletterSection {
-  padding: 160px 5% 80px; /* Increased top padding to match Figma proportions */
+  padding: 140px 5%;
   background-color: #dcfce7; /* Green background over full section */
   display: flex;
   justify-content: center;
@@ -29,7 +29,7 @@
 }
 
 .heading {
-  font-size: 6.5rem; /* Massive, memorable display size */
+  font-size: 4.6rem; /* Reduced by ~15% */
   font-weight: 600;
   line-height: 1;
   color: #111111;
@@ -41,7 +41,7 @@
   font-size: 1.25rem;
   font-weight: 400;
   color: #444444;
-  margin-bottom: 50px;
+  margin-bottom: 90px; /* Increased whitespace around CTA */
   line-height: 1.6;
 }
 
@@ -60,8 +60,7 @@
 
 .subscribeBtn:hover {
   background-color: #222222;
-  transform: translateY(-4px) scale(1.05); /* Float up and scale */
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Soft, deep shadow */
+  transform: scale(1.03); /* Subtle scale only */
 }
 
 /* Decorative abstract line graphics */
@@ -76,13 +75,13 @@
 
 .purpleHalfCircle {
   position: absolute;
-  right: 0;
+  right: -5px;
   top: 50%; /* Center vertically within the whole section */
-  width: 180px;
-  height: 360px;
+  width: 100px; /* Reduced size */
+  height: 200px;
   background-color: #a855f7;
-  border-top-left-radius: 360px;
-  border-bottom-left-radius: 360px;
+  border-top-left-radius: 200px;
+  border-bottom-left-radius: 200px;
   z-index: 0;
   animation: floatGeo 8s ease-in-out infinite;
   transform-origin: right center;

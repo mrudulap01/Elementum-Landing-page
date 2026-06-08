@@ -1,5 +1,5 @@
 .testimonialsSection {
-  padding: 120px 5%;
+  padding: 140px 5%;
   max-width: 1400px;
   margin: 0 auto;
   text-align: center;
@@ -8,7 +8,7 @@
 }
 
 .heading {
-  font-size: 4.5rem;
+  font-size: 3.2rem;
   font-weight: 600;
   line-height: 1.2;
   color: #111111;
@@ -24,7 +24,7 @@
   margin: 0 auto;
   position: relative;
   z-index: 2;
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08); /* Deeper premium shadow */
+  box-shadow: 0 10px 40px rgba(0,0,0,.03);
 }
 
 .quoteContent {
@@ -34,13 +34,13 @@
 }
 
 .quoteStart {
-  opacity: 0.8;
+  opacity: 0.4;
   flex-shrink: 0;
   margin-top: -10px;
 }
 
 .quoteEnd {
-  opacity: 0.8;
+  opacity: 0.4;
   flex-shrink: 0;
   transform: rotate(180deg);
   margin-top: auto;
@@ -61,7 +61,7 @@
   border-radius: 50%;
   background-size: cover;
   background-position: center;
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 5px 15px rgba(0, 0, 0, 0.04);
   z-index: 1;
   border: 4px solid #ffffff;
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
@@ -75,55 +75,28 @@
 .img1 {
   width: 70px;
   height: 70px;
-  top: 10%;
-  left: 12%;
+  top: 15%;
+  left: 10%;
   background-image: url('https://i.pravatar.cc/150?img=11');
   animation: floatAvatar 6s ease-in-out infinite;
 }
 
 .img2 {
-  width: 40px;
-  height: 40px;
-  top: 45%;
-  left: 2%;
-  background-image: url('https://i.pravatar.cc/150?img=68');
-  animation: floatAvatar 7s ease-in-out infinite 1s;
-}
-
-.img3 {
   width: 90px;
   height: 90px;
-  bottom: 10%;
-  left: 10%;
+  bottom: 15%;
+  left: 8%;
   background-image: url('https://i.pravatar.cc/150?img=12');
   animation: floatAvatar 5s ease-in-out infinite 2s;
 }
 
-.img4 {
-  width: 60px;
-  height: 60px;
-  top: 25%;
-  right: 12%;
-  background-image: url('https://i.pravatar.cc/150?img=44');
-  animation: floatAvatar 8s ease-in-out infinite 0.5s;
-}
-
-.img5 {
-  width: 45px;
-  height: 45px;
-  top: 55%;
-  right: 5%;
-  background-image: url('https://i.pravatar.cc/150?img=51');
-  animation: floatAvatar 6s ease-in-out infinite 1.5s;
-}
-
-.img6 {
-  width: 130px;
-  height: 130px;
-  bottom: -5%;
-  right: 8%;
+.img3 {
+  width: 100px;
+  height: 100px;
+  top: 20%;
+  right: 10%;
   background-image: url('https://i.pravatar.cc/150?img=60');
-  animation: floatAvatar 7s ease-in-out infinite 2.5s;
+  animation: floatAvatar 7s ease-in-out infinite 1s;
 }
 
 @keyframes floatAvatar {
